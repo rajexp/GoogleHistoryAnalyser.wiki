@@ -8,7 +8,7 @@ A program to analyse your google history in Python <br>
 <br>
 <h3>How to use:</h3></br>
 <ol>
-<li>Go to www.google.com/history<li>
+<li>Go to www.google.com/history</li>
 <li> Follow the steps below :
 <ol>
 <li>![open http://www.google.com/history](http://imgur.com/cnsUZVJ)</li>
